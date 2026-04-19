@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pawon Inggih</title>
+    <meta
+      name="description"
+      content="Halaman menu Pawon Inggih untuk kebutuhan catering B2B makanan tradisional Jawa bagi kantor, meeting, dan acara perusahaan."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="PI-LOGO.png" />
+    <link rel="stylesheet" href="products.css" />
+  </head>
+  <body>
+    <div class="products-page">
+      <header class="site-header">
+        <nav class="navbar container">
+          <a class="brand" href="index.html" aria-label="Kembali ke beranda Pawon Inggih">
+            <span class="brand-mark">
+              <img class="brand-logo" src="PI-LOGO.png" alt="Logo Pawon Inggih" />
+            </span>
+          </a>
+
+          <button
+            class="menu-toggle"   
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            type="button"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-links">
+            <a href="index.html">Beranda</a>
+            <a href="products.html">Produk</a>
+          </div>
+
+          <a
+            class="button button-soft desktop-only"
+            href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20bertanya%20tentang%20produk."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Belanja Sekarang
+          </a>
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+          <a href="index.html">Beranda</a>
+          <a href="products.html">Produk</a>
+          <a
+            class="button button-soft"
+            href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20bertanya%20tentang%20produk."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Belanja Sekarang
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section class="toolbar container">
+          <div class="search-box">
+            <input
+              id="productSearch"
+              type="search"
+              placeholder="Cari menu meeting, snack box, gudeg..."
+              aria-label="Cari menu catering"
+            />
+          </div>
+
+          <div class="filter-row" id="productFilters">
+            <button class="filter-chip is-active" type="button" data-filter="all">Semua</button>
+            <button class="filter-chip" type="button" data-filter="jajanan">Jajanan</button>
+            <button class="filter-chip" type="button" data-filter="makanan-utama">Makanan Utama</button>
+            <button class="filter-chip" type="button" data-filter="minuman">Minuman</button>
+            <button class="filter-chip" type="button" data-filter="paket">Paket Acara</button>
+          </div>
+        </section>
+
+        <section class="catalog container">
+          <div class="product-grid" id="productGrid">
+            <article class="product-card" data-category="jajanan" data-name="Klepon Lembut">
+              <div class="product-visual tone-1">
+                <img class="product-image" src="assets/products/klepon-lembut.jpg" alt="Klepon Lembut" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Jajanan</span>
+                  <strong>Rp14.000</strong>
+                </div>
+                <h3>Klepon Lembut</h3>
+                <p>Jajanan tradisional manis untuk coffee break meeting, hampers, dan suguhan tamu kantor.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Klepon%20Lembut."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="makanan-utama" data-name="Nasi Liwet Komplit">
+              <div class="product-visual tone-2">
+                <img class="product-image" src="assets/products/nasi-liwet-komplit.jpg" alt="Nasi Liwet Komplit" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Utama</span>
+                  <strong>Rp28.000</strong>
+                </div>
+                <h3>Nasi Liwet Komplit</h3>
+                <p>Menu utama lengkap untuk makan siang tim, rapat direksi, dan jamuan klien.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Nasi%20Liwet%20Komplit."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="jajanan" data-name="Lemper Gurih">
+              <div class="product-visual tone-3">
+                <img class="product-image" src="assets/products/lemper-gurih.jpg" alt="Lemper Gurih" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Jajanan</span>
+                  <strong>Rp16.000</strong>
+                </div>
+                <h3>Lemper Gurih</h3>
+                <p>Snack gurih praktis untuk paket meeting, seminar, dan kebutuhan event perusahaan.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Lemper%20Gurih."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="minuman" data-name="Wedang Uwuh Hangat">
+              <div class="product-visual tone-4">
+                <img class="product-image" src="assets/products/wedang-uwuh-hangat.jpg" alt="Wedang Uwuh Hangat" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Minuman</span>
+                  <strong>Rp18.000</strong>
+                </div>
+                <h3>Wedang Uwuh Hangat</h3>
+                <p>Minuman rempah signature untuk menyambut tamu, gathering, dan acara formal kantor.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Wedang%20Uwuh%20Hangat."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="paket" data-name="Paket Snack Box">
+              <div class="product-visual tone-5">
+                <img class="product-image" src="assets/products/paket-snack-box.jpg" alt="Paket Snack Box" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Paket</span>
+                  <strong>Rp32.000</strong>
+                </div>
+                <h3>Paket Snack Box</h3>
+                <p>Paket snack meeting siap distribusi untuk pelatihan, presentasi, dan acara internal.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Paket%20Snack%20Box."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="makanan-utama" data-name="Gudeg Kendil">
+              <div class="product-visual tone-6">
+                <img class="product-image" src="assets/products/gudeg-kendil.jpg" alt="Gudeg Kendil" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Utama</span>
+                  <strong>Rp30.000</strong>
+                </div>
+                <h3>Gudeg Kendil</h3>
+                <p>Hidangan tradisional premium untuk jamuan korporat dan makan bersama berskala tim.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Gudeg%20Kendil."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="jajanan" data-name="Serabi Mini">
+              <div class="product-visual tone-7">
+                <img class="product-image" src="assets/products/serabi-mini.jpg" alt="Serabi Mini" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Jajanan</span>
+                  <strong>Rp18.000</strong>
+                </div>
+                <h3>Serabi Mini</h3>
+                <p>Pelengkap snack box perusahaan untuk training, workshop, dan sesi presentasi.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Serabi%20Mini."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="minuman" data-name="Es Dawet Ayu">
+              <div class="product-visual tone-8">
+                <img class="product-image" src="assets/products/es-dawet-ayu.jpg" alt="Es Dawet Ayu" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Minuman</span>
+                  <strong>Rp16.000</strong>
+                </div>
+                <h3>Es Dawet Ayu</h3>
+                <p>Minuman tradisional segar untuk paket konsumsi event dan aktivitas kantor harian.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Es%20Dawet%20Ayu."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="makanan-utama" data-name="Rawon Jawa">
+              <div class="product-visual tone-9">
+                <img class="product-image" src="assets/products/rawon-jawa.jpg" alt="Rawon Jawa" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Utama</span>
+                  <strong>Rp32.000</strong>
+                </div>
+                <h3>Rawon Jawa</h3>
+                <p>Menu khas berkarakter untuk makan siang kantor dan penyajian tamu penting.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Rawon%20Jawa."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="paket" data-name="Paket Hantaran Jawa">
+              <div class="product-visual tone-10">
+                <img class="product-image" src="assets/products/paket-hantaran-jawa.jpg" alt="Paket Hantaran Jawa" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Paket</span>
+                  <strong>Rp85.000</strong>
+                </div>
+                <h3>Paket Hantaran Jawa</h3>
+                <p>Paket hantaran dan corporate gifting bernuansa tradisional untuk relasi bisnis.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Paket%20Hantaran%20Jawa."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="jajanan" data-name="Risoles Ragout">
+              <div class="product-visual tone-11">
+                <img class="product-image" src="assets/products/risoles-ragout.jpg" alt="Risoles Ragout" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Jajanan</span>
+                  <strong>Rp17.000</strong>
+                </div>
+                <h3>Risoles Ragout</h3>
+                <p>Snack premium gurih untuk coffee break kantor, rapat eksternal, dan paket seminar.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Risoles%20Ragout."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="jajanan" data-name="Pastel Isi Ayam">
+              <div class="product-visual tone-12">
+                <img class="product-image" src="assets/products/pastel-isi-ayam.jpg" alt="Pastel Isi Ayam" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Jajanan</span>
+                  <strong>Rp15.000</strong>
+                </div>
+                <h3>Pastel Isi Ayam</h3>
+                <p>Cocok untuk konsumsi rapat dan paket tamu dengan tekstur renyah serta isian gurih.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Pastel%20Isi%20Ayam."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="makanan-utama" data-name="Ayam Bakar Kalasan">
+              <div class="product-visual tone-13">
+                <img class="product-image" src="assets/products/ayam-bakar-kalasan.jpg" alt="Ayam Bakar Kalasan" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Utama</span>
+                  <strong>Rp34.000</strong>
+                </div>
+                <h3>Ayam Bakar Kalasan</h3>
+                <p>Menu favorit untuk makan siang tim dan jamuan tamu dengan rasa manis gurih khas Jawa.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Ayam%20Bakar%20Kalasan."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="minuman" data-name="Teh Rempah Rosella">
+              <div class="product-visual tone-14">
+                <img class="product-image" src="assets/products/teh-rempah-rosella.jpg" alt="Teh Rempah Rosella" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Minuman</span>
+                  <strong>Rp17.000</strong>
+                </div>
+                <h3>Teh Rempah Rosella</h3>
+                <p>Minuman segar bernuansa tradisional untuk paket konsumsi event dan penerimaan tamu bisnis.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Teh%20Rempah%20Rosella."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="paket" data-name="Paket Nasi Box Corporate">
+              <div class="product-visual tone-15">
+                <img class="product-image" src="assets/products/paket-nasi-box-corporate.jpg" alt="Paket Nasi Box Corporate" loading="lazy" />
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span class="pill">Paket</span>
+                  <strong>Rp38.000</strong>
+                </div>
+                <h3>Paket Nasi Box Corporate</h3>
+                <p>Paket makan lengkap siap distribusi untuk training, kunjungan klien, dan acara kantor.</p>
+                <a
+                  class="button button-soft"
+                  href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20pesan%20Paket%20Nasi%20Box%20Corporate."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pesan via WhatsApp
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="cta container">
+          <div class="cta-card">
+            <div>
+              <h2>Siap menghadirkan catering tradisional Jawa untuk kebutuhan bisnis Anda?</h2>
+            </div>
+            <a
+              class="button button-cta"
+              href="https://wa.me/6281234567890?text=Halo%20Pawon%20Inggih%2C%20saya%20ingin%20bertanya%20lebih%20lanjut."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="button-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img" focusable="false">
+                  <path
+                    d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .15 5.35.15 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.32-1.66a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.16-3.48-8.4ZM12.08 21.8h-.01a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.75.98 1-3.66-.23-.38a9.83 9.83 0 0 1-1.5-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.89 9.9Zm5.43-7.42c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.28-.47-2.44-1.5-.9-.8-1.5-1.8-1.68-2.1-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.48.71.31 1.27.5 1.7.64.71.23 1.35.2 1.86.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </span>
+              Hubungi Kami
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="products.js"></script>
+  </body>
+</html>
